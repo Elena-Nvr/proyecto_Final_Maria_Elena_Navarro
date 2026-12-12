@@ -32,9 +32,19 @@ API/
 Fecha: 9-dic-2026
 API: Toolshop · versión del contrato: 5.0.0
 Resultado: [5] pruebas, [5] pasaron, [0] fallaron
+## 📊 Resultado de ejecución
 
+| Indicador | Resultado |
+|---|---:|
+| 🧪 Pruebas ejecutadas | 5 |
+| ✅ Pruebas aprobadas | 5 |
+| ❌ Pruebas fallidas | 0 |
+| 🎯 Porcentaje de éxito | 100 % |
+
+**Estado general: ✅ APROBADO**
+
+---
 ## Detalle
-
 PASÓ/FALLÓ: GET brands reporte | Código esperado 200
 PASÓ/FALLÓ: GET categories reporte | Código esperado 200
 PASÓ/FALLÓ: GET products reporte | Código esperado 200
