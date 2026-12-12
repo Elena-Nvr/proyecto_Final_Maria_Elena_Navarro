@@ -44,12 +44,17 @@ Resultado: [5] pruebas, [5] pasaron, [0] fallaron
 **Estado general: ✅ APROBADO**
 
 ---
-## Detalle
-PASÓ/FALLÓ: GET brands reporte | Código esperado 200
-PASÓ/FALLÓ: GET categories reporte | Código esperado 200
-PASÓ/FALLÓ: GET products reporte | Código esperado 200
-PASÓ/FALLÓ: POST carts reporte | Código esperado 201
-PASÓ/FALLÓ: GET reports total sales reporte | Código esperado 200   
+## 📋 Detalle de las pruebas
+
+| N.º | Prueba | Código esperado | Resultado |
+|:---:|---|:---:|:---:|
+| 1 | GET brands reporte | 200 | ✅ PASÓ |
+| 2 | GET categories reporte | 200 | ✅ PASÓ |
+| 3 | GET products reporte | 200 | ✅ PASÓ |
+| 4 | POST carts reporte | 201 | ✅ PASÓ |
+| 5 | GET reports total sales reporte | 200 | ✅ PASÓ |
+
+---
 
 | Módulo | Peticiones | Qué comprueba |
 |---|:---:|---|
