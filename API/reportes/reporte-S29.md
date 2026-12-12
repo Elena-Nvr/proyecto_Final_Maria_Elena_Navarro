@@ -2,7 +2,7 @@
  
 Pruebas automatizadas en Postman para la API de [Toolshop](https://api.practicesoftwaretesting.com), una tienda hecha para practicar testing.
 
-## 👩‍💻 Autora  **Elena Navarro**
+## 👩‍💻 Autora :  **Elena Navarro**
  
 ### 📊 Información general
 
