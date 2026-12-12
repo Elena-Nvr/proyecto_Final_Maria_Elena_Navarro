@@ -55,6 +55,9 @@ Resultado: [5] pruebas, [5] pasaron, [0] fallaron
 | 5 | GET reports total sales reporte | 200 | ✅ PASÓ |
 
 ---
+## 🧪 Cobertura de pruebas
+
+La colección está organizada en cinco módulos principales.
 
 | Módulo | Peticiones | Qué comprueba |
 |---|:---:|---|
