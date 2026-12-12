@@ -1,9 +1,17 @@
-# Suite de pruebas de API – Toolshop
+## 📌 Suite de pruebas de API – Toolshop
  
 Pruebas automatizadas en Postman para la API de [Toolshop](https://api.practicesoftwaretesting.com), una tienda hecha para practicar testing.
  
-- **Versión de la API (contrato):** 5.0.0
-- **Peticiones:** 176
+### 📊 Información general
+
+| Indicador | Valor |
+|---|---|
+| 🛠️ Herramienta | Postman |
+| 🌐 API | Toolshop |
+| 📋 Versión del contrato | 5.0.0 |
+| 🧪 Peticiones de la colección | **176** |
+| 📦 Recursos evaluados | **8** |
+| 🔐 Perfiles de acceso | Sin token, usuario y administrador |
 
 ## Estructura del repositorio
  
@@ -30,32 +38,51 @@ PASÓ/FALLÓ: GET products reporte | Código esperado 200
 PASÓ/FALLÓ: POST carts reporte | Código esperado 201
 PASÓ/FALLÓ: GET reports total sales reporte | Código esperado 200   
 
- ## Qué prueba la suite
- 
-| Carpeta | Peticiones | Qué comprueba |
+| Módulo | Peticiones | Qué comprueba |
 |---|:---:|---|
-| Flujos por API | 99 | Casos válidos e inválidos de 8 recursos: Brands, Carts, Categories, Favorites, Images, Invoices, Products y Users. |
-| Roles | 26 | Qué puede hacer cada tipo de usuario: sin token, usuario y administrador. |
-| Esquemas | 22 | Que las respuestas tengan los campos y tipos correctos. Incluye un mock local con errores a propósito. |
-| Ciclo de vida | 22 | Vencimiento y renovación del token, flujo del carrito y cierre de sesión. |
-| Reporte | 7 | Genera un reporte de la ejecución en texto. |
+| 🔄 Flujos por API | 99 | Escenarios válidos e inválidos de los ocho recursos |
+| 🔐 Roles | 26 | Acceso sin token, usuario y administrador |
+| 📋 Esquemas | 22 | Campos y tipos de datos de las respuestas |
+| ♻️ Ciclo de vida | 22 | Tokens, carrito y cierre de sesión |
+| 📊 Reporte | 7 | Generación de reportes de ejecución |
+| **TOTAL** | **176** | **Peticiones de la colección** |
  
+### 📦 Recursos evaluados
+
+La suite contempla ocho recursos principales:
+
+1. **Brands:** gestión de marcas.
+2. **Carts:** operaciones del carrito de compras.
+3. **Categories:** categorías de productos.
+4. **Favorites:** productos favoritos.
+5. **Images:** recursos de imágenes.
+6. **Invoices:** consultas de facturas.
+7. **Products:** catálogo de productos.
+8. **Users:** operaciones de usuarios.
+
+---
 
 Códigos que se verifican:
- 
-| Código | Situación |
+## 🌐 Validación de códigos HTTP
+
+Las pruebas verifican diferentes respuestas del servidor.
+
+| Código | Resultado esperado |
 |:---:|---|
-| 200, 201, 204 | La operación funciona |
-| 401 | Falta el token |
-| 403 | El rol no tiene permiso |
-| 404 | El recurso no existe |
-| 409 | Dato repetido (correo o slug) |
-| 422 | Datos inválidos o cuerpo vacío | 
+| 🟢 200 | Operación exitosa |
+| 🟢 201 | Recurso creado correctamente |
+| 🟢 204 | Operación exitosa sin contenido |
+| 🟠 401 | Falta autenticación |
+| 🟠 403 | Permisos insuficientes |
+| 🔴 404 | Recurso no encontrado |
+| 🔴 409 | Conflicto por datos duplicados |
+| 🔴 422 | Datos inválidos o cuerpo vacío |
 
+---
 
-**Matriz de permisos** (código esperado):
- 
-| N.º | Endpoint / Recurso | Método | Sin token | Usuario | Administrador |
+### 📋 Matriz de permisos esperados
+
+| N.º | Endpoint | Método | Sin token | Usuario | Administrador |
 |:---:|---|:---:|:---:|:---:|:---:|
 | 1 | `/users/me` | GET | 401 | 200 | 200 |
 | 2 | `/invoices` | GET | 401 | 200 | 200 |
@@ -63,8 +90,9 @@ Códigos que se verifican:
 | 4 | `/favorites` | GET | 401 | 200 | 200 |
 | 5 | `/brands/id-inexistente-000` | DELETE | 401 | 403 | 404 |
 | 6 | `/users/{idAdmin}` | GET | 401 | 404 | 200 |
- 
 
+Estas pruebas permiten comprobar que los endpoints respeten las restricciones de acceso definidas en el contrato.
+---
 
 ## Seguridad
  
