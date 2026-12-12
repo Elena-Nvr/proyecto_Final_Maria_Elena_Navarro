@@ -16,13 +16,16 @@ Pruebas automatizadas en Postman para la API de [Toolshop](https://api.practices
 ## Estructura del repositorio
  
 ```text
-api/
-├── postman/
+API/
+├── Postman/
 │   ├── Suite-API-Toolshop.postman_collection.json
 │   └── Toolshop.postman_environment.json
+│
 └── reportes/
-    ├── runner.png
-    └── reporte.md
+    ├── reporte-S29.md
+    ├── reporte-S29.png
+    └── runner-S29.png
+```
 
 # Reporte de ejecución – Suite de API 
 
